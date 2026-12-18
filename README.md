@@ -2,7 +2,7 @@
 
 A small, original Android news reader using the public Hacker News Algolia API. Displays recent technology stories, caches the feed in Room, and supports local bookmarks. No API key is required.
 
-**Status: initial implementation; Android build, live API and test results not yet verified.**
+**Status: initial implementation; [first GitHub Actions run](https://github.com/bhavnamulani/compose-clean-architecture-sample/actions/runs/50240563171) passed debug build, JVM unit tests, lint and instrumented-test APK compilation. Live API and emulator UI test execution remain unverified.**
 
 ## Architecture
 
@@ -50,7 +50,8 @@ The last command requires an emulator or device. CI compiles UI tests but does n
 
 ## Next checks
 
-- [ ] Build and execute unit and instrumentation tests.
+- [x] Verify debug build, JVM unit tests, lint and UI-test APK compilation in GitHub Actions.
+- [ ] Run instrumentation tests on a device or emulator.
 - [ ] Verify refresh success, failed refresh and saved items after restart.
 - [ ] Add real screenshots; consider pagination, accessibility and database migration tests.
 
